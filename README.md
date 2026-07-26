@@ -1,16 +1,85 @@
-# React + Vite
+# TrendHive
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern e-commerce frontend built using React and Vite, inspired by Amazon, Flipkart, and Myntra.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://trendhive-cyan.vercel.app/
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Professional Navbar
+- Hero Banner
+- Top Categories
+- Featured Products
+- Best Sellers
+- Wishlist UI
+- Responsive Design
+- React Router Integration
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- React Router DOM
+- JavaScript
+- CSS Grid
+- Flexbox
+
+## Project Structure
+
+```text
+src
+│
+├── components
+│   ├── home
+│   ├── layout
+│   └── product
+│
+├── pages
+│   ├── Home
+│   ├── Products
+│   └── ProductDetails
+│
+├── routes
+│   └── AppRoutes.jsx
+│
+└── assets
+```
+
+## Installation
+
+```bash
+git clone https://github.com/LathaSri-Gattupalli/TrendHive.git
+
+cd TrendHive
+
+npm install
+
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Deployment
+
+Deployed using Vercel.
+
+## Screenshots
+
+### Home Page
+
+_Add screenshots here after uploading them to the repository._
+
+## Author
+
+- Mokshith
+- GitHub: https://github.com/LathaSri-Gattupalli
+
+## License
+
+This project is intended for educational and portfolio purposes.
