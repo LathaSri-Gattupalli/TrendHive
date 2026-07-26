@@ -1,0 +1,13 @@
+.products-page{
+
+    width:95%;
+
+    margin:30px auto;
+
+    display:grid;
+
+    grid-template-columns:
+    280px 1fr;
+
+    gap:30px;
+}

@@ -1,0 +1,27 @@
+.footer{
+
+    background:#021B3A;
+
+    color:white;
+
+    padding:70px 50px;
+}
+
+.footer-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:50px;
+}
+
+.footer p{
+
+    color:#d1d5db;
+}
+
+.copyright{
+    text-align: center;
+}

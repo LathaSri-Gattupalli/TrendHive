@@ -1,0 +1,129 @@
+.top-strip{
+    height:40px;
+    background:#06142E;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 50px;
+
+    font-size:14px;
+}
+
+.top-strip div{
+    display:flex;
+    gap:10px;
+}
+
+.main-navbar{
+
+    height:90px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:0 50px;
+
+    background:white;
+
+    box-shadow:
+    0 2px 15px rgba(0,0,0,0.06);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+}
+
+.logo{
+
+    font-size:42px;
+
+    font-weight:700;
+}
+
+.logo span{
+    color:#ff7a00;
+}
+
+.main-navbar input{
+
+    flex:1;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#F3F4F6;
+
+    padding-left:20px;
+
+    outline:none;
+}
+
+.main-navbar button{
+
+    width:110px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#ff7a00;
+
+    color:white;
+
+    font-weight:600;
+}
+
+.nav-icons{
+
+    display:flex;
+
+    gap:25px;
+}
+
+.nav-icons div{
+
+    display:flex;
+
+    gap:5px;
+
+    transition:0.3s;
+}
+
+.nav-icons div:hover{
+
+    color:#ff7a00;
+
+    transform:translateY(-2px);
+}
+.category-navbar{
+
+    height:55px;
+
+    background:white;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+    padding:0 50px;
+
+    border-bottom:1px solid #eee;
+}
