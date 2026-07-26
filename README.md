@@ -77,7 +77,7 @@ _Add screenshots here after uploading them to the repository._
 
 ## Author
 
-- Mokshith
+- LathaSri Gattupalli
 - GitHub: https://github.com/LathaSri-Gattupalli
 
 ## License
