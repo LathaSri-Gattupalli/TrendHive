@@ -15,12 +15,8 @@ function MainNavbar() {
         Trend<span>Hive</span>
       </h1>
 
-      <select>
-        <option>All Categories</option>
-      </select>
-
       <input
-        placeholder="Search products, brands and more..."
+        placeholder="Find more..."
       />
 
       <button>
