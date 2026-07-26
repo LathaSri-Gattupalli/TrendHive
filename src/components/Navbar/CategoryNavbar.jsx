@@ -3,23 +3,14 @@ import "./Navbar.css";
 function CategoryNavbar() {
   return (
     <div className="category-navbar">
-
-      <span>☰ All Categories</span>
-
-      <span>Electronics</span>
-
-      <span>Fashion</span>
-
-      <span>Mobiles</span>
-
-      <span>Home & Kitchen</span>
-
-      <span>Beauty</span>
-
-      <span>Books</span>
-
-      <span>Sports</span>
-
+      <p>All Categories</p>
+    <p>Electronics</p>
+    <p>Fashion</p>
+    <p>Mobiles</p>
+    <p>Home & Kitchen</p>
+    <p>Beauty</p>
+    <p>Books</p>
+    <p>Sports</p>
     </div>
   );
 }

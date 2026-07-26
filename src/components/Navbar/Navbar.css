@@ -127,3 +127,62 @@
 
     border-bottom:1px solid #eee;
 }
+
+@media (max-width: 768px) {
+
+    .main-navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px;
+        gap: 10px;
+        overflow: hidden;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .category-select {
+        display: none;
+    }
+
+    .search-bar {
+        width: 120px;
+        height: 35px;
+    }
+
+    .search-btn {
+        display: none;
+    }
+
+    .nav-icons {
+        display: flex;
+        gap: 8px;
+    }
+
+    .nav-icons span {
+        display: none;
+    }
+}
+
+@media (max-width:768px){
+
+    .category-navbar{
+
+        display:flex;
+        gap:20px;
+
+        overflow-x:auto;
+        white-space:nowrap;
+
+        padding:10px;
+
+        scrollbar-width:none;
+    }
+
+    .category-navbar::-webkit-scrollbar{
+
+        display:none;
+    }
+}
